@@ -1,0 +1,17 @@
+# Trained models, checkpoints and generated data (large; kept in Google Drive)
+models*/
+tmp_*/
+synth/
+analysis/
+figures/
+*.safetensors
+*.bin
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
