@@ -1,0 +1,5 @@
+generator,mode,filter,oracle_label_fidelity,mean_target_class_prob,retained_ratio,retained_count,synthetic_used,tail_synth_kept
+qwen1.5b,attribute_diversified,conffilter,0.206,0.122,0.039,127,125,0
+qwen1.5b,attribute_diversified,oraclefilter,0.63,0.564,0.499,1630,1574,1111
+qwen7b,attribute_diversified,conffilter,0.25,0.158,0.066,215,195,0
+qwen7b,attribute_diversified,oraclefilter,0.77,0.7,0.648,2119,1864,1321

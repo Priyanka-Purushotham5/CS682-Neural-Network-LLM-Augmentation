@@ -1,0 +1,9 @@
+generator,mode,IR,generated,kept_after_dedup_and_leak_check,removed_total,removed_test_overlap,synthetic_used_in_training,gen_gpu_minutes
+qwen1.5b,zero_shot,100,3269,3190,79,44,2489,2.601
+qwen1.5b,few_shot,100,3269,3178,91,42,2490,1.936
+qwen1.5b,attribute_diversified,100,3269,3190,79,27,2490,2.68
+qwen7b,zero_shot,100,3269,3096,173,10,2446,5.408
+qwen7b,few_shot,100,3269,2236,1033,102,1986,4.471
+qwen7b,attribute_diversified,100,3269,3088,181,85,2490,5.412
+qwen1.5b,attribute_diversified,10,1842,1808,34,23,1398,1.88
+qwen1.5b,attribute_diversified,50,2971,2910,61,30,2261,2.458
