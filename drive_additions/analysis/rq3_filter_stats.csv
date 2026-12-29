@@ -1,0 +1,3 @@
+filter,oracle_label_fidelity,mean_target_class_prob,retained_ratio,retained_count,synthetic_used,tail_synth_kept
+conffilter,0.24961762006729887,0.15822698175907135,0.06576934842459468,215,195,0
+oraclefilter,0.7696543285408382,0.7002522945404053,0.6482104619149587,2119,1864,1321

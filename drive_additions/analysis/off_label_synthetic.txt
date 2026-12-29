@@ -1,0 +1,40 @@
+target=top up reverted -> oracle=top up by cash or cheque (0.24) | My txp ups rnt dwnw! 421.
+target=top up reverted -> oracle=card not working (0.37) | My tx didn't work right frsttime. Thnx for helpin'!
+target=top up reverted -> oracle=top up failed (0.94) | I received an error when trying to top up my account.
+target=top up reverted -> oracle=reverted card payment? (0.70) | I apologize to you for any inconvenience caused by this issue. We will immediately investigate the situation to ensure that your funds are returned promptly. Thank you for bringing this to our attention.
+target=top up reverted -> oracle=failed transfer (0.31) | Problem resolved. Thanks!
+target=top up reverted -> oracle=pending top up (0.94) | Why is it taking so long to receive my updated balance after attempting to top up?
+target=top up reverted -> oracle=top up failed (0.63) | I apologize for any inconvenience caused. Our system will be notified immediately regarding your top-up attempt and we will investigate the issue promptly. Thank you for your patience while we resolve this matter.
+target=top up reverted -> oracle=pending top up (0.67) | Your top-up was successfully processed. Why do you need to check again?
+target=top up reverted -> oracle=reverted card payment? (0.55) | If your top-up has been reverted, please ensure that you have completed all required fields in the refund request form, including any documentation or proof of identity needed by 3D Secure authentication. This step is crucial as incomplete information may affect the final processing of your refund.
+target=top up reverted -> oracle=lost or stolen card (0.44) | Hey there! Can u tell me how to fix ths cuz i cant find any docs bout ur 2nlp app. Thx in advance.
+target=beneficiary not allowed -> oracle=failed transfer (0.45) | I try 2nd time, still fail. Plz help!
+target=beneficiary not allowed -> oracle=card not working (0.87) | I'm being denied access.
+target=beneficiary not allowed -> oracle=declined card payment (0.38) | Your request has been denied due to exceeding the maximum limit. Please review your settings or try again later.
+target=beneficiary not allowed -> oracle=terminate account (0.25) | Dear [Beneficiary's Name],
+target=beneficiary not allowed -> oracle=lost or stolen card (0.21) | I'm not allowed to make any more transactions.
+target=beneficiary not allowed -> oracle=lost or stolen card (0.34) | I'm not allowed! D:
+target=beneficiary not allowed -> oracle=failed transfer (0.58) | Why can't I send money directly to someone? It seems like there's an issue with transferring it to their account.
+target=beneficiary not allowed -> oracle=declined cash withdrawal (0.97) | My request to withdraw funds has been denied again, frustratingly. What's worse, I've had this happen multiple times now with different issues each time.
+target=beneficiary not allowed -> oracle=declined transfer (0.31) | Unfortunately, due to system updates, you are no longer eligible to make these financial transactions through this service. Please contact customer support for further assistance.
+target=beneficiary not allowed -> oracle=failed transfer (0.83) | Why can't I send money to this person? It's so frustrating that every time there's an issue, they just don't respond or help me figure out what's wrong.
+target=beneficiary not allowed -> oracle=failed transfer (0.32) | Hey there! Just wanted to check in - was it okay if I made that quick transfer? I'm trying to stay organized, you know?
+target=beneficiary not allowed -> oracle=failed transfer (0.29) | Thank you for contacting our support team regarding your inability to make the requested transaction. We appreciate your patience as we investigate this issue to ensure that all participants meet eligibility criteria effectively.
+target=beneficiary not allowed -> oracle=card payment fee charged (0.50) | Dear [Beneficiary],
+target=beneficiary not allowed -> oracle=declined transfer (0.27) | Can't b0t transf3r $hit, fr3d! 2nite?
+target=beneficiary not allowed -> oracle=lost or stolen card (0.36) | Ugh, 2 becuz 4wants 2b the benficiar but dnt wans it 2happen 2me...
+target=wrong amount of cash received -> oracle=cash withdrawal not recognised (0.69) | Ouch! Wrong cash... looks like an errand scam at first glance.
+target=wrong amount of cash received -> oracle=transfer fee charged (0.95) | We regret to inform you that the exact sum as requested has not yet been delivered. Please contact us for further assistance.
+target=wrong amount of cash received -> oracle=cash withdrawal not recognised (0.33) | Hey there! Sooo confused - what's up? The cash you're expecting ain't coming through quite like we discussed. Could it be... maybe an accounting error or something? Just wanted to check in before things get really stressful.
+target=wrong amount of cash received -> oracle=card payment fee charged (0.57) | Please contact support with your transaction details.
+target=wrong amount of cash received -> oracle=direct debit payment not recognised (0.65) | Thank you for bringing this matter to our attention. We will ensure that such an error does not occur again in the future and investigate your complaint further.
+target=wrong amount of cash received -> oracle=wrong exchange rate for cash withdrawal (0.76) | Contact your bank immediately as you have been overcharged at the ATM station.
+target=wrong amount of cash received -> oracle=direct debit payment not recognised (0.30) | The machine dispensed more money than was intended and has already processed it as payment, leading to an incorrect charge on your account. To resolve this issue, please contact customer support immediately to initiate a refund process.
+target=wrong amount of cash received -> oracle=wrong exchange rate for cash withdrawal (0.62) | The ATM transaction indicates you were overcharged by approximately $30 compared to what was originally debited. Please contact customer service immediately to resolve this discrepancy and return the excess funds promptly.
+target=wrong amount of cash received -> oracle=transaction charged twice (0.74) | Wrong amount given back at your request. Please contact support immediately.
+target=wrong amount of cash received -> oracle=transaction charged twice (0.36) | Wrong amount! Please try again.
+target=wrong amount of cash received -> oracle=order physical card (0.30) | Please contact support with details.
+target=wrong amount of cash received -> oracle=request refund (0.74) | Thank you for bringing this discrepancy to our attention. Please proceed to your nearest branch for a refund.
+target=transfer timing -> oracle=transfer not received by recipient (0.20) | I'm waitin' 2 hear fr om ur reply. 2m4n l8k?
+target=transfer timing -> oracle=balance not updated after bank transfer (0.41) | When will your international transfer be available for access in your account? Please note that the waiting period may vary depending on the transaction processing time.
+target=transfer timing -> oracle=transfer into account (0.92) | Where do u wanna t transfer thin?

@@ -1,0 +1,16 @@
+{
+ "qwen7b|zero_shot|100": {
+  "input_count": 3269,
+  "kept_count": 3096,
+  "removed_or_contaminated": 173,
+  "contaminated_count": 10,
+  "synthetic_used": 2446
+ },
+ "qwen7b|attribute_diversified|100": {
+  "input_count": 3269,
+  "kept_count": 3088,
+  "removed_or_contaminated": 181,
+  "contaminated_count": 85,
+  "synthetic_used": 2490
+ }
+}

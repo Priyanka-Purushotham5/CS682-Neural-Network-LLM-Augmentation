@@ -1,0 +1,25 @@
+[0] true=11 -> pred=41 | How do I locate my card?
+[2] true=11 -> pred=12 | I ordered a card but it has not arrived. Help please!
+[3] true=11 -> pred=12 | Is there a way to know when my card will arrive?
+[4] true=11 -> pred=12 | My card has not arrived yet.
+[5] true=11 -> pred=12 | When will I get my card?
+[7] true=11 -> pred=12 | i have not received my card
+[10] true=11 -> pred=41 | How do I track my card?
+[11] true=11 -> pred=12 | How long does a card delivery take?
+[17] true=11 -> pred=12 | Why hasn't my card been delivered?
+[22] true=11 -> pred=12 | How long should my new card take to arrive?
+[24] true=11 -> pred=12 | My card has not arrived yet, where is it?
+[30] true=11 -> pred=12 | My card hasn't arrived yet.
+[32] true=11 -> pred=12 | How do I know when my card will arrive?
+[33] true=11 -> pred=12 | I'm still waiting on my card to be delivered.
+[36] true=11 -> pred=41 | I'm starting to think my card is lost because it still hasn't arrived, can you help?
+[37] true=11 -> pred=42 | Is there tracking info available?
+[40] true=13 -> pred=38 | Why won't my card show up on the app?
+[41] true=13 -> pred=0 | I would like to reactivate my card.
+[43] true=13 -> pred=38 | I have received my card, can you help me put it in the app?
+[45] true=13 -> pred=11 | I received my new card, but I don't see it in the app anywhere.  What do I do?
+[48] true=13 -> pred=44 | Can I put my old card back into the system? I just found it/
+[55] true=13 -> pred=41 | Hello, I found the card I misplaced and I need to reactive it, how do I do that?
+[57] true=13 -> pred=12 | How do I view the card I received in the app?
+[62] true=13 -> pred=0 | I found my card, I would like to reactivate it.
+[64] true=13 -> pred=42 | Can I reactivate my lost card that I found this morning in my jacket pocket?

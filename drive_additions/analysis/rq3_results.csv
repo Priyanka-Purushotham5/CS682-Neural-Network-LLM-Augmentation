@@ -1,0 +1,7 @@
+,test_macro_f1,test_macro_f1,test_bottom_third_recall,test_bottom_third_recall,test_accuracy,test_accuracy
+,mean,std,mean,std,mean,std
+method,,,,,,
+llm_qwen7b_attribute_diversified,0.8147,,0.8654,,0.8201,
+llm_qwen7b_attribute_diversified_conffilter,0.4134,,0.0212,,0.5188,
+llm_qwen7b_attribute_diversified_oraclefilter,0.8204,,0.7308,,0.8282,
+none,0.3739,,0.0,,0.4873,
