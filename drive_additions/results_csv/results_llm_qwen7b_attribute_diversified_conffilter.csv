@@ -1,0 +1,2 @@
+run_name,IR,actual_IR,seed,method,train_size,best_epoch,train_minutes,train_accuracy,train_macro_f1,train_bottom_third_recall,val_accuracy,val_macro_f1,val_bottom_third_recall,test_accuracy,test_macro_f1,test_bottom_third_recall
+deberta_IR100_seed0_llm_qwen7b_attribute_diversified_conffilter,100,89.0,0,llm_qwen7b_attribute_diversified_conffilter,1767,12.0,1.52,0.9575551782682513,0.6363358815400293,0.1474358974358974,0.4987012987012987,0.39924900824533877,0.019230769230769232,0.5188311688311689,0.41342296190654426,0.021153846153846155
